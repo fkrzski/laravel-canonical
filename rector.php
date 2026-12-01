@@ -73,8 +73,6 @@ return static function (RectorConfig $rectorConfig): void {
         LevelSetList::UP_TO_PHP_85,
         SetList::CODE_QUALITY,
         SetList::DEAD_CODE,
-        SetList::EARLY_RETURN,
-        SetList::PHP_85,
         SetList::TYPE_DECLARATION,
     ]);
 };
